@@ -3,8 +3,8 @@
   "description": "Self-owned ETH validator queue history. Seeded from etheralpha/validatorqueue-com (frozen 2026-10-25), appended daily thereafter.",
   "seededFrom": "etheralpha/validatorqueue-com@historical_data.json",
   "seedThrough": "2026-10-25",
-  "recordCount": 1266,
-  "lastAppended": "2026-12-08 05:54 UTC"
+  "recordCount": 1267,
+  "lastAppended": "2026-12-09 03:02 UTC"
  },
  "records": [
   {
@@ -19848,6 +19848,17 @@
    "entry_wait": 8.53,
    "exit_queue": 1032564,
    "exit_wait": 17.93,
+   "current_entry_churn": 256,
+   "current_exit_churn": 256,
+   "source": "beacon-node https://ethereum-beacon-api.publicnode.com"
+  },
+  {
+   "date": "2026-12-09",
+   "validators": 0,
+   "entry_queue": 455932,
+   "entry_wait": 7.92,
+   "exit_queue": 1237751,
+   "exit_wait": 21.49,
    "current_entry_churn": 256,
    "current_exit_churn": 256,
    "source": "beacon-node https://ethereum-beacon-api.publicnode.com"
