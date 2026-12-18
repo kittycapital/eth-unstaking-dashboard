@@ -1,29 +1,29 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17 19:28 UTC",
-    "dataThrough": "2026-12-17",
+    "lastUpdated": "2026-12-18 00:02 UTC",
+    "dataThrough": "2026-12-18",
     "queueStaleDays": 0,
     "queueStale": false,
     "staleAfterDays": 3,
     "dataSource": "beacon-node https://ethereum-beacon-api.publicnode.com + CoinGecko + Historical CSV",
     "queueSource": "beacon-node https://ethereum-beacon-api.publicnode.com",
-    "recordCount": 1275,
-    "priceRecords": 3935,
-    "recordsWithPrice": 1275,
-    "priceThrough": "2026-12-17"
+    "recordCount": 1276,
+    "priceRecords": 3936,
+    "recordsWithPrice": 1276,
+    "priceThrough": "2026-12-18"
   },
   "stats": {
-    "currentQueue": 2595303,
-    "currentEntryQueue": 280447,
-    "currentNetFlow": -2314856,
-    "currentExitWaitDays": 45.06,
-    "currentEntryWaitDays": 4.87,
-    "avgQueue": 282328.0,
-    "maxQueue": 2673349,
+    "currentQueue": 2699909,
+    "currentEntryQueue": 338396,
+    "currentNetFlow": -2361513,
+    "currentExitWaitDays": 46.87,
+    "currentEntryWaitDays": 5.87,
+    "avgQueue": 284538.0,
+    "maxQueue": 2699909,
     "minQueue": 2,
-    "currentPrice": 1487.05,
-    "correlation": 0.4298,
-    "lastUpdated": "2026-12-17 19:28 UTC"
+    "currentPrice": 1436.65,
+    "correlation": 0.4201,
+    "lastUpdated": "2026-12-18 00:02 UTC"
   },
   "inflectionPoints": [
     {
@@ -15886,7 +15886,11 @@
     },
     {
       "date": "2026-12-17",
-      "price": 1487.05
+      "price": 1359.26
+    },
+    {
+      "date": "2026-12-18",
+      "price": 1436.65
     }
   ],
   "data": [
@@ -28637,8 +28641,18 @@
       "exitWaitDays": 45.06,
       "entryWaitDays": 4.87,
       "validators": 0,
-      "ethPrice": 1487.05,
-      "exitQueueUSD": 3859.35
+      "ethPrice": 1359.26,
+      "exitQueueUSD": 3527.69
+    },
+    {
+      "date": "2026-12-18",
+      "exitQueue": 2699909,
+      "entryQueue": 338396,
+      "exitWaitDays": 46.87,
+      "entryWaitDays": 5.87,
+      "validators": 0,
+      "ethPrice": 1436.65,
+      "exitQueueUSD": 3878.82
     }
   ]
 }
