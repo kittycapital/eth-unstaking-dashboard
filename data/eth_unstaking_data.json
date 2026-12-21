@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-21 00:02 UTC",
+    "lastUpdated": "2026-12-21 09:54 UTC",
     "dataThrough": "2026-12-21",
     "queueStaleDays": 0,
     "queueStale": false,
@@ -21,9 +21,9 @@
     "avgQueue": 291300.0,
     "maxQueue": 2807971,
     "minQueue": 2,
-    "currentPrice": 1540.81,
-    "correlation": 0.395,
-    "lastUpdated": "2026-12-21 00:02 UTC"
+    "currentPrice": 1496.25,
+    "correlation": 0.3948,
+    "lastUpdated": "2026-12-21 09:54 UTC"
   },
   "inflectionPoints": [
     {
@@ -14442,7 +14442,7 @@
     },
     {
       "date": "2025-12-21",
-      "price": 2977.33
+      "price": 3001.84
     },
     {
       "date": "2025-12-22",
@@ -15902,7 +15902,7 @@
     },
     {
       "date": "2026-12-21",
-      "price": 1540.81
+      "price": 1496.25
     }
   ],
   "data": [
@@ -25303,8 +25303,8 @@
       "exitWaitDays": 12.32,
       "entryWaitDays": 8.8,
       "validators": 993541,
-      "ethPrice": 2977.33,
-      "exitQueueUSD": 2113.65
+      "ethPrice": 3001.84,
+      "exitQueueUSD": 2131.05
     },
     {
       "date": "2025-12-22",
@@ -28693,8 +28693,8 @@
       "exitWaitDays": 47.03,
       "entryWaitDays": 4.11,
       "validators": 0,
-      "ethPrice": 1540.81,
-      "exitQueueUSD": 4174.31
+      "ethPrice": 1496.25,
+      "exitQueueUSD": 4053.59
     }
   ]
 }
