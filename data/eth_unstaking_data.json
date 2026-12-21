@@ -1,29 +1,29 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-20 19:02 UTC",
-    "dataThrough": "2026-12-20",
+    "lastUpdated": "2026-12-21 00:02 UTC",
+    "dataThrough": "2026-12-21",
     "queueStaleDays": 0,
     "queueStale": false,
     "staleAfterDays": 3,
     "dataSource": "beacon-node https://ethereum-beacon-api.publicnode.com + CoinGecko + Historical CSV",
     "queueSource": "beacon-node https://ethereum-beacon-api.publicnode.com",
-    "recordCount": 1278,
-    "priceRecords": 3938,
-    "recordsWithPrice": 1278,
-    "priceThrough": "2026-12-20"
+    "recordCount": 1279,
+    "priceRecords": 3939,
+    "recordsWithPrice": 1279,
+    "priceThrough": "2026-12-21"
   },
   "stats": {
-    "currentQueue": 2754366,
-    "currentEntryQueue": 258853,
-    "currentNetFlow": -2495513,
-    "currentExitWaitDays": 47.82,
-    "currentEntryWaitDays": 4.49,
-    "avgQueue": 289094.0,
+    "currentQueue": 2709164,
+    "currentEntryQueue": 236714,
+    "currentNetFlow": -2472450,
+    "currentExitWaitDays": 47.03,
+    "currentEntryWaitDays": 4.11,
+    "avgQueue": 291300.0,
     "maxQueue": 2807971,
     "minQueue": 2,
-    "currentPrice": 1551.81,
-    "correlation": 0.403,
-    "lastUpdated": "2026-12-20 19:02 UTC"
+    "currentPrice": 1540.81,
+    "correlation": 0.395,
+    "lastUpdated": "2026-12-21 00:02 UTC"
   },
   "inflectionPoints": [
     {
@@ -15898,7 +15898,11 @@
     },
     {
       "date": "2026-12-20",
-      "price": 1551.81
+      "price": 1563.25
+    },
+    {
+      "date": "2026-12-21",
+      "price": 1540.81
     }
   ],
   "data": [
@@ -28679,8 +28683,18 @@
       "exitWaitDays": 47.82,
       "entryWaitDays": 4.49,
       "validators": 0,
-      "ethPrice": 1551.81,
-      "exitQueueUSD": 4274.25
+      "ethPrice": 1563.25,
+      "exitQueueUSD": 4305.76
+    },
+    {
+      "date": "2026-12-21",
+      "exitQueue": 2709164,
+      "entryQueue": 236714,
+      "exitWaitDays": 47.03,
+      "entryWaitDays": 4.11,
+      "validators": 0,
+      "ethPrice": 1540.81,
+      "exitQueueUSD": 4174.31
     }
   ]
 }
