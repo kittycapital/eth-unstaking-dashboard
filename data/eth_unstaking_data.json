@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22 02:28 UTC",
+    "lastUpdated": "2026-12-22 09:41 UTC",
     "dataThrough": "2026-12-22",
     "queueStaleDays": 0,
     "queueStale": false,
@@ -21,9 +21,9 @@
     "avgQueue": 293505.0,
     "maxQueue": 2807971,
     "minQueue": 2,
-    "currentPrice": 1493.97,
-    "correlation": 0.3869,
-    "lastUpdated": "2026-12-22 02:28 UTC"
+    "currentPrice": 1465.02,
+    "correlation": 0.3867,
+    "lastUpdated": "2026-12-22 09:41 UTC"
   },
   "inflectionPoints": [
     {
@@ -15906,7 +15906,7 @@
     },
     {
       "date": "2026-12-22",
-      "price": 1493.97
+      "price": 1465.02
     }
   ],
   "data": [
@@ -28707,8 +28707,8 @@
       "exitWaitDays": 47.08,
       "entryWaitDays": 3.52,
       "validators": 0,
-      "ethPrice": 1493.97,
-      "exitQueueUSD": 4051.17
+      "ethPrice": 1465.02,
+      "exitQueueUSD": 3972.67
     }
   ]
 }
