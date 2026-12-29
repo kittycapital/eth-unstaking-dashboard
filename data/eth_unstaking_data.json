@@ -1,29 +1,29 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28 21:49 UTC",
-    "dataThrough": "2026-12-28",
+    "lastUpdated": "2026-12-29 05:17 UTC",
+    "dataThrough": "2026-12-29",
     "queueStaleDays": 0,
     "queueStale": false,
     "staleAfterDays": 3,
     "dataSource": "beacon-node https://ethereum-beacon-api.publicnode.com + CoinGecko + Historical CSV",
     "queueSource": "beacon-node https://ethereum-beacon-api.publicnode.com",
-    "recordCount": 1286,
-    "priceRecords": 3946,
-    "recordsWithPrice": 1286,
-    "priceThrough": "2026-12-28"
+    "recordCount": 1287,
+    "priceRecords": 3947,
+    "recordsWithPrice": 1287,
+    "priceThrough": "2026-12-29"
   },
   "stats": {
-    "currentQueue": 2651827,
-    "currentEntryQueue": 97275,
-    "currentNetFlow": -2554552,
-    "currentExitWaitDays": 46.04,
-    "currentEntryWaitDays": 1.69,
-    "avgQueue": 306429.0,
+    "currentQueue": 2667737,
+    "currentEntryQueue": 52675,
+    "currentNetFlow": -2615062,
+    "currentExitWaitDays": 46.31,
+    "currentEntryWaitDays": 0.91,
+    "avgQueue": 308566.0,
     "maxQueue": 2807971,
     "minQueue": 2,
-    "currentPrice": 1557.29,
-    "correlation": 0.3436,
-    "lastUpdated": "2026-12-28 21:49 UTC"
+    "currentPrice": 1581.4,
+    "correlation": 0.337,
+    "lastUpdated": "2026-12-29 05:17 UTC"
   },
   "inflectionPoints": [
     {
@@ -14474,7 +14474,7 @@
     },
     {
       "date": "2025-12-29",
-      "price": 2948.83
+      "price": 2938.75
     },
     {
       "date": "2025-12-30",
@@ -15930,7 +15930,11 @@
     },
     {
       "date": "2026-12-28",
-      "price": 1557.29
+      "price": 1577.57
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1581.4
     }
   ],
   "data": [
@@ -25411,8 +25415,8 @@
       "exitWaitDays": 6.26,
       "entryWaitDays": 12.94,
       "validators": 983786,
-      "ethPrice": 2948.83,
-      "exitQueueUSD": 1063.11
+      "ethPrice": 2938.75,
+      "exitQueueUSD": 1059.47
     },
     {
       "date": "2025-12-30",
@@ -28791,8 +28795,18 @@
       "exitWaitDays": 46.04,
       "entryWaitDays": 1.69,
       "validators": 0,
-      "ethPrice": 1557.29,
-      "exitQueueUSD": 4129.66
+      "ethPrice": 1577.57,
+      "exitQueueUSD": 4183.44
+    },
+    {
+      "date": "2026-12-29",
+      "exitQueue": 2667737,
+      "entryQueue": 52675,
+      "exitWaitDays": 46.31,
+      "entryWaitDays": 0.91,
+      "validators": 0,
+      "ethPrice": 1581.4,
+      "exitQueueUSD": 4218.76
     }
   ]
 }
