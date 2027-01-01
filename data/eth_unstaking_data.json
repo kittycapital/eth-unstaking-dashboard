@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01 01:44 UTC",
+    "lastUpdated": "2027-01-01 10:28 UTC",
     "dataThrough": "2027-01-01",
     "queueStaleDays": 0,
     "queueStale": false,
@@ -21,9 +21,9 @@
     "avgQueue": 315066.0,
     "maxQueue": 2807971,
     "minQueue": 2,
-    "currentPrice": 1586.32,
-    "correlation": 0.317,
-    "lastUpdated": "2027-01-01 01:44 UTC"
+    "currentPrice": 1611.97,
+    "correlation": 0.3171,
+    "lastUpdated": "2027-01-01 10:28 UTC"
   },
   "inflectionPoints": [
     {
@@ -15946,7 +15946,7 @@
     },
     {
       "date": "2027-01-01",
-      "price": 1586.32
+      "price": 1611.97
     }
   ],
   "data": [
@@ -28847,8 +28847,8 @@
       "exitWaitDays": 48.11,
       "entryWaitDays": 0.06,
       "validators": 0,
-      "ethPrice": 1586.32,
-      "exitQueueUSD": 4395.45
+      "ethPrice": 1611.97,
+      "exitQueueUSD": 4466.53
     }
   ]
 }
